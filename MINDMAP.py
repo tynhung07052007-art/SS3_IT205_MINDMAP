@@ -8,7 +8,7 @@
 
 # 2. Vòng lặp for và range()
 # Cú pháp: for i in range(n):
-# range() tạo dãy số (0 → n-1).
+# range() tạo dãy số (0 đến n-1).
 # Dùng khi biết số lần lặp cụ thể.
 # Ứng dụng: duyệt danh sách, in số, tính tổng.
 # Ưu điểm: ngắn gọn, dễ đọc.
